@@ -1,0 +1,22 @@
+﻿<Window x:Class="WpfAppEmployees.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Список сотрудников" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 20">
+            <Button Content="Добавить сотрудника" Width="150" Height="30" Background="ForestGreen" Foreground="White" Click="AddEmployee_Click"/>
+            <Button Content="Обновить" Width="100" Height="30" Background="LightSkyBlue" Foreground="White" Margin="10 0 0 0" Click="Refresh_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Список сотрудников:" FontSize="16" FontWeight="Bold" Margin="0 0 0 10"/>
+            <ListBox Name="EmployeesListBox" Height="400" Margin="0 0 0 20"/>
+        </StackPanel>
+    </Grid>
+</Window>
